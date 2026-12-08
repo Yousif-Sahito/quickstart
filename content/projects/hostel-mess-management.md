@@ -4,11 +4,13 @@ description: "Production-ready cross-platform hostel mess management platform wi
 summary: "Decoupled client-server system for hostel operations: meal tracking, billing, room allocation, RBAC, and FCM notifications across Android, iOS, Web, and Desktop."
 date: 2026-01-15
 ShowBreadCrumbs: true
+sourceUrl: "https://github.com/Yousif-Sahito/messapp-backend"
+
 ShowToc: true
 ShowReadingTime: true
-sourceUrl: "https://github.com/Yousif-Sahito"
+
 cover:
-  image: "/images/projects/hms.png"
+  image: "/images/projects/hostel-mess-management.png"
   alt: "Hostel Mess Management System login screen"
 techStack: "Flutter · Node.js · Express · MySQL · Prisma · JWT · Firebase FCM"
 ---
@@ -191,6 +193,6 @@ Decoupled endpoints protected by JWT authentication interceptor.
 
 ## 🔗 Explore More
 
-- [View on GitHub](https://github.com/Yousif-Sahito)
+- [Hostel Mess backend repository on GitHub](https://github.com/Yousif-Sahito/messapp-backend)
 - [E-commerce Platform](/projects/ecommerce-platform/)
 - [Air line management System](/projects/ams/)
