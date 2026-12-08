@@ -129,12 +129,6 @@ url = "https://github.com/Yousif-Sahito/Real-Time-Audio-Spectrum-Analyzer"
 techStack = "Python"
 
 [[projects]]
-title = "Mess App Backend"
-description = "Backend repository for a mess-management app."
-url = "https://github.com/Yousif-Sahito/messapp-backend"
-techStack = "JavaScript"
-
-[[projects]]
 title = "NewsMonkey"
 description = "News website covering business, entertainment, health, science, sports, technology, and more."
 url = "https://github.com/Yousif-Sahito/NewsMonkey_React_Based_Website"
