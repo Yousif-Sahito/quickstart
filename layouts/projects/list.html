@@ -18,7 +18,7 @@
 {{- end }}
 
 {{- $pages := union .RegularPages .Sections }}
-{{- $paginator := .Paginate $pages }}
+{{- $paginator := .Paginate $pages 50 }}
 
 <div class="projects-grid">
   {{- range $paginator.Pages }}
@@ -34,6 +34,22 @@
     </div>
     {{- end }}
     <a class="entry-link" aria-label="View project: {{ .Title | plainify }}" href="{{ .Permalink }}"></a>
+  </article>
+  {{- end }}
+
+  {{- range .Site.Data.github_projects.projects }}
+  <article class="project-card post-entry">
+    <header class="entry-header">
+      <h2>{{ .title }}</h2>
+    </header>
+    <div class="entry-content">
+      <p>{{ .description }}</p>
+      {{- with .techStack }}
+      <p><strong>Tech:</strong> {{ . }}</p>
+      {{- end }}
+      <p>View on GitHub</p>
+    </div>
+    <a class="entry-link" aria-label="View GitHub project: {{ .title | plainify }}" href="{{ .url }}" target="_blank" rel="noopener noreferrer"></a>
   </article>
   {{- end }}
 </div>
