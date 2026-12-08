@@ -10,7 +10,7 @@ ShowToc: true
 ShowReadingTime: true
 
 cover:
-  image: "/images/projects/hostel-mess-management.png"
+  image: "/images/projects/hms.png"
   alt: "Hostel Mess Management System login screen"
 techStack: "Flutter · Node.js · Express · MySQL · Prisma · JWT · Firebase FCM"
 ---
