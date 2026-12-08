@@ -6,7 +6,7 @@ date: 2025-04-15
 ShowBreadCrumbs: true
 ShowToc: true
 ShowReadingTime: true
-sourceUrl: "https://github.com/Yousif-Sahito"
+sourceUrl: "https://github.com/Yousif-Sahito/Air_Line_Management_System"
 cover:
   image: "/images/projects/ams.png"
   alt: "Pakistan Airlines Management System dashboard"
